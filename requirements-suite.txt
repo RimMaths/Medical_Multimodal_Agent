@@ -1,0 +1,16 @@
+# Dans le .venv existant ; torch/torchvision doivent être compatibles entre eux.
+numpy
+pandas
+matplotlib
+opencv-python
+pillow
+ipykernel
+scikit-learn
+torch>=2.4
+torchvision>=0.19
+transformers>=4.49,<5
+accelerate
+safetensors
+langgraph>=0.2,<2
+streamlit
+# Optionnel : easyocr, ultralytics (notebook 03b)

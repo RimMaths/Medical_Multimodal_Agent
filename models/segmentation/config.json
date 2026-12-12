@@ -1,0 +1,12 @@
+{
+  "size": 224,
+  "base": 16,
+  "threshold": 0.5,
+  "seed": 42,
+  "epochs": 15,
+  "batch_size": 4,
+  "lr": 0.001,
+  "normalization": "RGB / 255",
+  "resize": "letterbox",
+  "loss": "masked BCE + soft Dice (equal weights)"
+}

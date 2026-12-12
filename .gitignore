@@ -1,0 +1,22 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+.env
+.env.*
+*.pem
+*.key
+/data/
+/runs/
+/cache/
+*.zip
+*.pt
+*.pth
+*.safetensors
+*.onnx
+# Petit checkpoint U-Net : partage possible via dépôt privé.
+!/models/segmentation/unet_isic2017.pt
+# Pour les autres poids : échange privé hors Git ou Git LFS.
+/models/**/predictions/
+*.tmp
